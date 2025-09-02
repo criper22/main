@@ -1,0 +1,24 @@
+Text
+use .ahk - easy
+cliker.ahk
+
+Numpad7::
+loop
+{
+  sendinput,{LButton}
+  sleep 100
+}
+Numpad8::reload
+
+
+
+bind.ahk
+
+Numpad4::
+{
+  sendinput,{F6}
+  sleep 100
+  sendinput,{F}
+  sleep 100
+  sendinput,{Enter}
+}
